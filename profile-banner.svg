@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="348" viewBox="0 0 960 348" role="img" aria-labelledby="title description">
+  <title id="title">Mohana Hatami</title>
+  <desc id="description">Information technology and entrepreneurship. Karino Club, Babolsar.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#102B40"/>
+      <stop offset="1" stop-color="#174355"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="348" rx="18" fill="url(#background)"/>
+  <rect x="1" y="1" width="958" height="346" rx="17" fill="none" stroke="#33596C"/>
+  <g fill="none" stroke="#5B8192" stroke-width="1" opacity=".44">
+    <path d="M649 44H912M649 93H912M649 142H912M649 191H912M649 240H912M649 289H912"/>
+    <path d="M670 44V289M719 44V289M768 44V289M817 44V289M866 44V289M912 44V289"/>
+  </g>
+  <g fill="none" stroke-width="3">
+    <path d="M719 93H866V240H719Z" stroke="#82A8B5"/>
+    <path d="M719 191H768V142H866M817 142V240" stroke="#82A8B5"/>
+    <path d="M670 240H768V191H817V93H866" stroke="#FFCF49" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle cx="866" cy="93" r="9" fill="#FFCF49"/>
+  <circle cx="670" cy="240" r="4" fill="#FFCF49"/>
+  <path d="M52 270H908" stroke="#5B8192" opacity=".55"/>
+  <circle cx="62" cy="67" r="7" fill="#FFCF49"/>
+  <text x="81" y="75" fill="#FFCF49" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" letter-spacing="2">KARINO CLUB</text>
+  <g fill="#FBF8EF" font-family="Georgia, 'Times New Roman', serif" font-size="89">
+    <text x="55" y="159">Mohana</text>
+    <text x="55" y="239">Hatami</text>
+  </g>
+  <text x="55" y="315" fill="#DFE9EA" font-family="Arial, Helvetica, sans-serif" font-size="25">Information technology &amp; entrepreneurship</text>
+  <text x="907" y="315" fill="#FFCF49" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="end">Babolsar</text>
+</svg>
